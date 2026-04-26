@@ -211,7 +211,7 @@ class ProfileScreen extends StatelessWidget {
             child: ClipRRect(
               borderRadius: BorderRadius.circular(24),
               child: Image.asset(
-                'assets/prf.png', // Replace with asset image
+                "asset WhatsApp Image 2026-04-25 at 11.55.09 PM.jpeg', // Replace with asset image",
                 fit: BoxFit.cover,
               ),
             ),
